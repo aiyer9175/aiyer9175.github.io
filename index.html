@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anirudh Iyer</title>
+  <meta name="description" content="Anirudh Iyer — AI safety, mechanism design, and auctions. Applied math, statistics, and piano performance at UCLA.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Anirudh Iyer</a>
+    <nav class="main">
+      <a class="active" href="index.html">About</a>
+      <a href="index.html#research">Research</a>
+      <a href="music.html">Music</a>
+      <a href="hobbies.html">Hobbies</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="hero">
+    <div class="portrait">
+      <img src="assets/img/portrait.jpg" alt="Anirudh Iyer" width="800" height="1000">
+      <div class="socials">
+        <a href="https://github.com/aiyer9175" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://x.com/anirudh_iyer8" aria-label="X (Twitter)" title="X / Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg>
+        </a>
+        <a href="mailto:aiyer917@g.ucla.edu" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="bio">
+      <p>I'm Anirudh Iyer, a final-year undergraduate at UCLA studying applied mathematics, statistics, and piano performance.</p>
+
+      <p>My interests lie at the intersection of AI safety and mechanism design. As AI agents increasingly negotiate, bid, and transact on our behalf, the question of how they behave becomes partly a question of incentives. I'm fascinated by designing the rules, payoffs, and information an agent faces so that following the rules is its best strategy, rather than simply hoping it won't break them.</p>
+
+      <p>I'm currently working with Professor Abhishek Nagaraj at UC Berkeley's Data Innovation and AI Lab, studying when large language models lie for money. Using Gneezy's sender–receiver deception game, we measure how often models deceive, how that depends on what they gain and what the other player loses, and which interventions, such as audits, fines, and peer monitoring, push them back toward honesty. Next, we're building a broader benchmark of mechanism-design interventions for AI agents.</p>
+
+      <p>I'm also fascinated by markets, particularly ad auctions. With Professor Robert Zeithammer at UCLA, I'm testing whether reinforcement-learning bidders discover the same shortcut real advertisers appear to use: in first-price auctions with randomly switching reserve prices, bids pile up just above the high reserve.</p>
+
+      <p>I've loved baseball for as long as I can remember, and I've studied its strategic side through game theory. In a group project, we modeled every pitch as a game between pitcher and batter, where the batter acts on a noisy read of the pitch's location, using every pitch of the 2025 MLB season. The project was nominated as the best in the class.</p>
+
+      <div class="interests">
+        <span class="label">Interests</span>
+        <span class="tag">AI safety</span>
+        <span class="tag">Mechanism design</span>
+        <span class="tag">Auctions &amp; market design</span>
+        <span class="tag">Multi-agent RL</span>
+        <span class="tag">Game theory</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESEARCH ===================== -->
+  <section id="research">
+    <h2>Research</h2>
+    <div class="pubs">
+
+      <article class="pub">
+        <a class="thumb" href="https://github.com/aiyer9175/deception-lab"><img src="assets/img/thumb-deception.jpg" alt="Chart: share of games in which each model lied under different audit and fine interventions"></a>
+        <div>
+          <h3>Do AI Agents Lie for Money? Deception and Mechanism Design for LLMs</h3>
+          <div class="meta">with Prof. Abhishek Nagaraj · UC Berkeley Data Innovation and AI Lab</div>
+          <div class="venue">Ongoing<span class="badge">In progress</span></div>
+          <p class="desc">LLM senders play Gneezy's (2005) deception game. We estimate lie rates, lie aversion, and cutoff stakes against human benchmarks, then test which mechanisms (audits, fines, peer monitors) make honesty the model's best response.</p>
+          <div class="pills">
+            <a href="https://github.com/aiyer9175/deception-lab">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <a class="thumb" href="https://github.com/aiyer9175/reserve-bunching-rl"><img src="assets/img/thumb-auction.svg" alt="Schematic of bids bunching just above a high reserve price"></a>
+        <div>
+          <h3>Do Learning Bidders Discover the Reserve-Price Heuristic?</h3>
+          <div class="meta">with Prof. Robert Zeithammer · UCLA Anderson</div>
+          <div class="venue">Ongoing<span class="badge">In progress</span></div>
+          <p class="desc">Real first-price auction bids bunch at the reserve price, which Alcobendas &amp; Zeithammer explain with a "censoring heuristic." I simulate these auctions with PPO bidders and test whether they converge to Bayes–Nash equilibrium, to the heuristic, or to something else.</p>
+          <div class="pills">
+            <a href="https://github.com/aiyer9175/reserve-bunching-rl">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <a class="thumb" href="https://github.com/Spacetimeee/167proj2/blob/main/paper/main.pdf"><img src="assets/img/thumb-perception.jpg" alt="Batter payoff lines against the pitcher's zone rate, with the equilibrium marked"></a>
+        <div>
+          <h3>Seeing Strikes: A Perception Game of Pitch Location and Swing Decisions in Major League Baseball</h3>
+          <div class="meta">Andrew Belezzuoli, <b>Anirudh Iyer</b>, Gaspard Robo, Armaan Thadwal, Mario Truong, Austin Xu</div>
+          <div class="venue">Math 167 (Game Theory), UCLA · Dec 2026<span class="badge">Nominated: best in class</span></div>
+          <p class="desc">Each pitch is a zero-sum game: the pitcher throws a strike or a chase pitch, and the batter swings or takes after a noisy read of the location. Payoffs come from run expectancy in every game state of the 2025 season.</p>
+          <p class="note">Expansion: I extended the model on my own, adding more game states, batter–pitcher type matchups, and an <a href="https://aiyer9175.github.io/math167finalproj/">interactive solver</a>.</p>
+          <div class="pills">
+            <a class="primary" href="https://github.com/Spacetimeee/167proj2/blob/main/paper/main.pdf">Paper</a>
+            <a href="https://github.com/Spacetimeee/167proj2">Code</a>
+            <a href="https://aiyer9175.github.io/math167finalproj/">Interactive</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===================== SIDE PROJECTS ===================== -->
+  <section id="projects">
+    <h2>Side projects</h2>
+    <ul class="side">
+      <li>
+        <span class="name">OttoneuIQ</span>
+        <span class="what">RL agents that learn bidding strategies in repeated auctions with budget constraints, built as a co-GM for an Ottoneu fantasy league.</span>
+        <span class="links"><a href="https://github.com/aiyer9175/OttoneuIQ">Code</a></span>
+      </li>
+      <li>
+        <span class="name">eephus.io</span>
+        <span class="what">An interactive MLB draft tool with a regression lab, custom draft boards, and college-to-pro comparisons.</span>
+        <span class="links"><a class="live" href="https://eephus.io">Live</a><a href="https://github.com/aiyer9175/eephus.io">Code</a></span>
+      </li>
+      <li>
+        <span class="name">GOOSE</span>
+        <span class="what">A projection system for the 2027 MLB season.</span>
+        <span class="links"><a href="https://github.com/aiyer9175/GOOSE">Code</a></span>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Anirudh Iyer</span>
+    <span><a href="mailto:aiyer917@g.ucla.edu">aiyer917@g.ucla.edu</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
